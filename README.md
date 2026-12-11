@@ -1,20 +1,7 @@
-# 💫 About Me:
-👨‍💻 I’m currently working on: Developing mobile games using Unity, with a focus on improving my skills in game design and development. My current project is a puzzle mobile game called Puzzle World Tour, which is in closed test, will be published soon.<br><br>🤝 I’m looking to collaborate on: Exciting game development projects, especially those involving Unity or Unreal Engine, where I can contribute to both the technical and creative aspects of game design.<br><br>👐 I’m looking for help with: Expanding my knowledge in advanced Unity features, including optimizing performance for mobile platforms, and learning more about AI implementation in games.<br><br>🌱 I’m currently learning: Game development methodologies, focusing on Agile practices, along with C#, C++.<br><br>💬 Ask me about: Game development, my experiences creating Lost in Chase and KnockBarrel, and the challenges of working on game jams and rapid development cycles.<br><br>⚡ Fun fact: I developed a full platformer game in just 24 hours as part of a game jam!
+# Hi, I'm Berkay! 👋
 
+I'm a master's student in **Computer Game Engineering at Newcastle University**. Most of my experience so far has been in mobile game development. Now I'm expanding my focus to PC games, particularly **systems design, technical and production workflows, and AI-assisted engineering**.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/berkaymustafaoglu) [![Website](https://img.shields.io/badge/Website-%23a128df.svg?logo=google-chrome&logoColor=white)](https://berkaymustafaoglu.com)
+I keep building projects to develop my skills and learn something new from each one. My goal is to start my career in the games industry as a **graduate or junior game developer**, contributing to a team while learning as much as I can from it.
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=flat&logo=csharp&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=flat&logo=WordPress&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat&logo=sqlite&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) 
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=wilwaerin&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-[![](https://visitcount.itsvg.in/api?id=wilwaerin&icon=5&color=1)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Please don't hesitate to say hello!
